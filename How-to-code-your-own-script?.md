@@ -5,10 +5,17 @@
 **Step 3:** Open it with any text editor (i prefer Intelij IDEA or AkelPad) and use these:
 
 **Want comment?** use **||**!
+
 Example:
+
 `sendChat "example" || Sending something to chat` (you can use it after methods)
+
 or just
+
 `|| My own script lol` (or just in line)
+
+
+
 
 
 
