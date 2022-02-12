@@ -32,3 +32,5 @@ Methods:
 `wait <time>` pauses the script for <time> seconds
 
 `exitCurrentServer` exits current server or world
+
+`fakeLag <time>` lags your client for <time seconds> (i coded it randomly tryna code wait)
