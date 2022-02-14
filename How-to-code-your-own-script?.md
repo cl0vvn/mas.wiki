@@ -29,6 +29,8 @@ Methods:
 
 `sendError <message>` sends <message> with red color (visible only for you)
 
+`sendMessage <message>` sends <message> to chat as player (you can type commands innit)
+
 `wait <time>` pauses the script for <time> seconds
 
 `exitCurrentServer` exits current server or world
